@@ -1,0 +1,99 @@
+header {
+    background-image: url(/img/mclaren_header.jpg);
+}
+header {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.leftmenu::-webkit-scrollbar {
+    height: 12px;
+}
+
+.leftmenu::-webkit-scrollbar-track {
+    background: black;
+}
+
+.leftmenu::-webkit-scrollbar-thumb {
+    background: orangered;
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: orange
+}
+
+body {
+    background-color: #f58129;
+
+}
+
+#mclaren{
+    box-shadow: #59AEE4 0px 0px 30px;
+}
+
+nav.leftmenu {
+    background-color: #272225;
+}
+
+article:hover {
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px #1a1a1a;
+}
+
+article {
+    margin-top: 2em;
+    background-color: #FF8000;
+    line-height: 1.6;
+}
+
+article>div {
+    display: flex;
+
+}
+
+article>h2 {
+    color: whitesmoke;
+    font-weight: bold;
+    font-family: 'Saira', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-left: 5px solid #000;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+.prv {
+    border-radius: 6px;
+    background-color: #ff8000;
+    margin-right: 1em;
+    padding: 10px;
+}
+
+.drh {
+    border-radius: 6px;
+    background-color: #FF8000;
+    padding: 10px;
+}
+
+.prv:hover {
+    transition: 0.3s;
+    box-shadow: orange 10px 10px 30px;
+}
+
+.drh:hover {
+    transition: 0.3s;
+    box-shadow: orange 10px 10px 30px;
+}
+
+.hamburger {
+    color: #FF8000;
+    background-color: #272225;
+}
+
+.sidebar a:hover {
+    background-color: #3f3f3f;
+    color: #FF8000
+}

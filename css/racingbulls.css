@@ -1,0 +1,55 @@
+header {
+    background-image: url(/img/racingbulls_header.jpg);
+
+}
+body {
+    background-color: #143DD7;
+}
+.leftmenu {
+    background-color: #D6D6D6;
+}
+#vcarb{
+    box-shadow: #1868DB 0px 0px 8px 9.5px;
+}
+
+.hamburger {
+    background-color: #143DD7 ;
+    color: white;
+}
+.hamburger:hover {
+    background-color: #1868DB;
+}
+.sidebar{
+    background-color: #143DD7;
+}
+.sidebar a{
+    color: white;
+}
+.sidebar a:hover{
+     background-color: #D6D6D6;
+     color:black;
+}
+
+article{
+    line-height: 1.6;
+    color: white;
+}
+article h2{
+    color: white;
+    padding-left: 13px;
+    border-left: #D6D6D6 5px solid;
+}
+
+article:hover{
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px white;
+}
+.leftmenu::-webkit-scrollbar-thumb {
+    background: silver;
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: white;
+}

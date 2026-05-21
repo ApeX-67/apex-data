@@ -1,0 +1,41 @@
+header{
+    background-image: url(/img/redbull_header.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body{
+    background-color: #021736 ;
+    font-family:sans-serif;
+}
+
+.leftmenu{
+    background-color: #ea1d2c;
+}
+#redbull{
+    box-shadow: #FCD901 0px 0px 80px;
+}
+p{
+    line-height: 1.6;
+    color: silver;
+    font-size: 18px;
+}
+article>h2{
+    color: #ea1d2c;
+    font-weight: bold;
+    padding-left: 13px;
+    border-left: #ea1d2c 5px solid;
+}
+
+.hamburger{
+    background-color:#021736 ;
+}
+.sidebar{
+    background-color: #021736;
+}
+
+article:hover{
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: #ea1d2c 0 10px 30px;
+}

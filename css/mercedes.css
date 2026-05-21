@@ -1,0 +1,63 @@
+body {
+    font-family: sans-serif;
+
+}
+
+header {
+    background-image: url(/img/mercedes_header.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hamburger:hover{
+    color: #00a39c;
+}
+h2{
+    font-family: 'Orbitron', sans-serif;
+    color: #00A19B;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding-left: 13px;
+    border-left: #00A19B 4px solid;
+}
+
+article {
+    padding:1em;
+    line-height: 1.6;
+}
+
+article:hover {
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px #00a39c;
+    
+}
+#merc{
+    box-shadow: #00a39c 0px 0px 25px;
+}
+.hamburger {
+    color: white;
+    background-color: #272225;
+}
+
+.sidebar a:hover {
+    background-color: #3f3f3f;
+    color: #00a39c;
+}
+
+.leftmenu::-webkit-scrollbar {
+    height: 12px;
+}
+
+.leftmenu::-webkit-scrollbar-track {
+    background: silver;
+}
+
+.leftmenu::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: #00a39c;
+}

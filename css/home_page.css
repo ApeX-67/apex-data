@@ -1,0 +1,162 @@
+header {
+    background-image: url(/img/home_header.jpg);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    overflow-x: hidden; 
+}
+
+.articles {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+}
+
+h2 {
+    margin-bottom: 15px;
+    border-bottom: 3px solid red;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
+.two-column {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.two-column .text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.two-column .image {
+    flex: 1;
+    min-width: 280px;
+}
+
+.two-column img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+
+.highlight {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.timeline {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step {
+    flex: 1;
+    min-width: 250px; 
+    background: #262626;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    line-height: 1.5;
+}
+
+.step:hover {
+    background: #333;
+}
+
+
+.features {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    flex: 1;
+    min-width: 120px;
+    background: #262626;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    background: red;
+    color: white;
+}
+
+nav.leftmenu {
+    background-color: #1a1a1a;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+#f1examp {
+    margin-left: 10em;
+}
+
+.sidebar.active ~ .container-fixed {
+    transform: translateX(250px);
+    transition: transform 0.3s ease;
+}
+
+.container-fixed {
+    transition: transform 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+    #f1examp {
+        margin-left: 0; 
+    }
+}
+
+
+@media (max-width: 768px) {
+    .two-column {
+        flex-direction: column; 
+    }
+    
+    .timeline {
+        flex-direction: column; 
+    }
+    
+    .step {
+        width: 100%;
+    }
+
+    .sidebar.active ~ .container-fixed {
+        transform: translateX(200px); 
+    }
+}

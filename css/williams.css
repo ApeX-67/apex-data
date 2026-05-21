@@ -1,0 +1,47 @@
+#williams{
+    box-shadow: #1868DB 0px 0px 8px 8px;
+}
+header {
+    background-image: url(/img/williams_header.jpg);
+}
+
+article>h2 {
+    padding-left: 13px;
+    border-left: 5px solid #1868DB;
+    font-size: 1.25em;
+    color: #257cf5;
+}
+article{
+    
+    line-height: 1.4;
+    font-size: larger;
+    padding: 15px;
+}
+.hamburger{
+    background-color: silver;
+    color: #1868DB;
+}
+.sidebar{
+    background-color: silver;
+    border-bottom:gray solid 1px;
+}
+
+.sidebar a:hover{
+    color:white;
+    background-color: #1868DB;
+}
+
+.leftmenu::-webkit-scrollbar-thumb {
+    background: #257cf5;
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: #1868DB;
+}
+article:hover {
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px blue;
+    
+}

@@ -1,0 +1,58 @@
+header {
+    background-image: url(/img/astonmartin_header.jpg);
+}
+
+body {
+    background-color: #0A5A4F;
+}
+
+.leftmenu::-webkit-scrollbar-thumb {
+    background: #0e8575;
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: #0A5A4F;
+}
+
+article:hover {
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px white;
+}
+
+article {
+    color: white;
+    padding: 2.3em;
+}
+p{
+    line-height: 1.7;
+    font-size: 1.2em;
+}
+
+article>h2 {
+    padding-left: 13px;
+    border-left: 4px solid white;
+}
+.leftmenu{
+    background-color: #0A5A4F;
+}
+#aston{
+    box-shadow: 0 10px 30px white;
+}
+
+.hamburger {
+    background-color: #0A5A4F;
+    color: white;
+}
+.hamburger:hover {
+    background-color: #0e8575;
+}   
+
+.sidebar{
+    background-color: #0A5A4F;
+}
+.sidebar a:hover{
+    color: white;
+    background-color: #0e8575;
+}

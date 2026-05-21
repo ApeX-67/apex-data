@@ -1,0 +1,46 @@
+body {
+    background-color: #E4001B;
+}
+
+header {
+    background-image: url(/img/ferrari_header.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.leftmenu {
+    background-color: red;
+}
+
+.leftmenu::-webkit-scrollbar-thumb {
+    background: rgb(245, 189, 47);
+    border-radius: 6px;
+}
+
+.leftmenu::-webkit-scrollbar-thumb:hover {
+    background: #FFEC01;
+}
+
+#ferrari {
+    box-shadow: #FFEC01 0px 0px 8px 8px;
+}
+
+article h2 {
+    color: rgb(255, 255, 255);
+    border-left: green solid 5px;
+    padding-left: 13px;
+}
+
+p {
+    line-height: 1.5;
+    font-size: larger;
+    color: white;
+}
+
+article:hover {
+    transform: translateX(3px);
+    transition: 0.5s;
+    box-shadow: 0 10px 30px #FFEC01;
+    
+}
